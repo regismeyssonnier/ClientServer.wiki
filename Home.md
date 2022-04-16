@@ -1,4 +1,4 @@
-Welcome to the ClientServer wiki!
+# Welcome to the ClientServer wiki!
 
 
 ## 1. Client / Server
